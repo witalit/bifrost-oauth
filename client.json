@@ -1,0 +1,1 @@
+{"application_type":"web","client_id":"https://witalit.github.io/bifrost-oauth/client.json","client_name":"Bifrost MCP Gateway","client_uri":"https://bifrost.morpheuus.duckdns.org","grant_types":["authorization_code","refresh_token"],"redirect_uris":["https://bifrost.morpheuus.duckdns.org/api/oauth/callback"],"response_types":["code"],"token_endpoint_auth_method":"none"}
